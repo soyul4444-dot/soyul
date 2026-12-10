@@ -1,7 +1,7 @@
 // 이 객체만 고치면 소개와 프로젝트 카드가 함께 바뀝니다.
 const portfolio = {
-  name: "ㅇㅅㅇ",
-  introduction: "AI로 필요한 것을 직접 만드는 ㅇㅅㅇ",
+  name: "소율",
+  introduction: "AI로 필요한 것을 직접 만드는 소율",
   courseName: "과정 이름 입력 예정",
   coursePeriod: "기간 입력 예정",
   projects: [
