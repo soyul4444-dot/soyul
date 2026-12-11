@@ -13,6 +13,14 @@ const portfolio = {
   ]
 };
 
+const newsProject = portfolio.projects.find((project) => project.label === "AUTOMATION");
+Object.assign(newsProject, {
+  status: "\uC81C\uC791 \uC911",
+  description: "\uAD00\uC2EC \uC788\uB294 \uB274\uC2A4\uB97C \uBAA8\uC544 \uD544\uC694\uD55C \uB54C \uC54C\uB9BC\uC73C\uB85C \uBC1B\uC544\uBCF4\uB294 \uC6F9\uC571\uC774\uC5D0\uC694.",
+  problem: "\uC5EC\uB7EC \uACF3\uC758 \uB274\uC2A4\uB97C \uC9C1\uC811 \uCC3E\uC544\uBCF4\uB294 \uBC88\uAC70\uB85C\uC6C0\uC744 \uC904\uC774\uACE0 \uC2F6\uC5C8\uC5B4\uC694.",
+  tech: "AI \uD65C\uC6A9 \uC124\uACC4 \u00B7 \uC790\uB3D9\uD654 \uD750\uB984"
+});
+
 const projectGrid = document.querySelector("#project-grid");
 const courseMeta = document.querySelector("#course-meta");
 
@@ -25,6 +33,10 @@ projectGrid.innerHTML = portfolio.projects
       <p class="card-label">${project.label}</p>
       <h3>${project.title}</h3>
       <p class="card-description">${project.description}</p>
+      ${project.problem ? `<dl class="project-details">
+        <div><dt>\uD574\uACB0\uD558\uB824\uB294 \uBB38\uC81C</dt><dd>${project.problem}</dd></div>
+        <div><dt>\uC0AC\uC6A9\uD55C AI \uB610\uB294 \uAE30\uC220</dt><dd>${project.tech}</dd></div>
+      </dl>` : ""}
       <span class="status">${project.status}</span>
       <button class="card-button" type="button" disabled aria-label="${project.title} 상세 보기 준비 중">
         자세히 보기

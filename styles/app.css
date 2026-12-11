@@ -187,6 +187,28 @@ h3 {
 }
 
 .card-description { min-height: 50px; }
+.project-details {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+}
+
+.project-details div {
+  padding-top: 10px;
+  border-top: 2px dashed rgba(50, 26, 92, .35);
+}
+
+.project-details dt {
+  font-size: 14px;
+  font-weight: 850;
+}
+
+.project-details dd {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 700;
+}
 .status {
   justify-self: start;
   padding: 5px 10px;
