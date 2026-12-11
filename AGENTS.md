@@ -76,7 +76,8 @@
 ## 확정한 것 · 기술 스택
 
 - MVP 구현 방식: 설치 없이 HTML, CSS, JavaScript로 만든 정적 웹앱
-- 사용 파일: index.html, styles/app.css, app.js
+- 사용 파일: index.html, styles/app.css, app.js, assets/monster-mascot.png
+- 첫 화면 캐릭터: assets/monster-mascot.png의 하늘색 몬스터 마스코트를 첫 화면 오른쪽에 넣는다. 휴대폰에서는 제목 아래에 보이도록 반응형으로 배치한다.
 - 프로젝트 카드 데이터: app.js의 portfolio 객체 한 곳에서 관리한다. 프로젝트를 추가하거나 수정할 때 이 객체만 고친다.
 - 외부 라이브러리와 비밀값은 사용하지 않는다.
 
